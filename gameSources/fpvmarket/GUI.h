@@ -14,6 +14,9 @@
 #include "avgRating.h"
 #include "localization.h"
 #include "profiler.h"
+#include "Sound.h"
+#include "texture.h"
+#include "statistick.h"
 
 class GUI {
 private:
@@ -29,6 +32,7 @@ private:
 	bool showNames = false;
 	bool showDev = false;
 	bool showOther = false;
+	bool showStat = false;
 
 	float minValue = 0.0f;
 	float maxValue = 2000.0f;
@@ -132,7 +136,6 @@ private:
 
 	CompType type;
 	bool buyingWin = false;
-
 public:
 	GUI() {
 		for (int i = 0; i < langs.size(); i++) {
@@ -190,6 +193,8 @@ public:
 
 					if (myBalance >= build.getSecuritySystemPrice()) {
 						myBalance -= build.getSecuritySystemPrice();
+						
+						losses += build.getSecuritySystemPrice();
 
 						saveDataForPlayer(build.getSecuritySystemPrice(), averageRating(),
 							"-");
@@ -267,6 +272,7 @@ public:
 		ImGui::Begin(returnStringFromLang("MAIN_WIN").c_str());
 
 		ImGui::Checkbox(returnStringFromLang("OPEN_STORE").c_str(), &isOpen);
+		ImGui::Checkbox("Set winter mode", &isWinter);
 
 		sectionTitle(returnStringFromLang("WINDOWS").c_str());
 		const float spacing = ImGui::GetStyle().ItemSpacing.x;
@@ -281,6 +287,7 @@ public:
 			toggleSmall(returnStringFromLang("PERF").c_str(), showPerformance, false);
 			toggleSmall(returnStringFromLang("PRICE").c_str(), showPrices, true);
 			toggleSmall(returnStringFromLang("NAMES").c_str(), showNames, true);
+			toggleSmall(returnStringFromLang("STATISTICK").c_str(), showStat, true);
 			toggleSmall(returnStringFromLang("OTHER").c_str(), showOther, false);
 
 			if (getBoolFromJson("DEVMODE"))
@@ -399,6 +406,8 @@ public:
 				if (myBalance >= totalPrice) {
 
 					saveDataForPlayer(totalPrice, averageRating(), "-");
+					
+					losses += totalPrice;
 
 					for (auto& p : getDataForPlayer().players) myBalance = p.balance;
 
@@ -431,7 +440,7 @@ public:
 		ImGui::End();
 		popStyle();
 	}
-	void renderDevWindow() {
+	void renderDevWindow(float dt,Sound& sound) {
 		if (!showDev) return;
 
 		pushStyle();
@@ -442,6 +451,11 @@ public:
 			for (const auto& line : Profiler::getMemoryUsage()) ImGui::Text("%s", line.c_str());
 		}
 
+		ImGui::Text("All loaded textures: %d", getTexturesCount());
+		ImGui::Text("Sound sources: %d", sound.getSourcesCount());
+		ImGui::Text("Sound buffers: %d", sound.getBuffersCount());
+		ImGui::Text("Frame processing duration(ms): %.1f", dt * 1000);
+		
 		ImGui::End();
 		popStyle();
 	}
@@ -517,15 +531,39 @@ public:
 		ImGui::End();
 		popStyle();
 	}
+
+	void renderStatistickWin(){
+		if (!showStat) return;
+
+		pushStyle();
+		ImGui::SetNextWindowPos(ImVec2(380.0f, 10.0f), ImGuiCond_FirstUseEver);
+		ImGui::SetNextWindowSize(ImVec2(150.0f, 150.0f), ImGuiCond_FirstUseEver);
+
+		if (ImGui::Begin(returnStringFromLang("STATISTICK").c_str(), &showPerformance)) {
+			Stat stat = getStatistick();
+
+			ImGui::Text("%s %d$", returnStringFromLang("STAT_P_FOR_DAY").c_str(), stat.purchasesForDay);
+			ImGui::Dummy({ 0.0f,5.0f });
+			ImGui::Text("%s %d$", returnStringFromLang("STAT_SFD_FOR_DAY").c_str(), stat.sallesForDay);
+			ImGui::Dummy({ 0.0f, 5.0f });
+			ImGui::Text("%s %d$", returnStringFromLang("STAT_L_FOR_DAY").c_str(), stat.losesForDay);
+			ImGui::Dummy({ 0.0f, 5.0f});
+			ImGui::Text("%s %.1fsec", returnStringFromLang("STAT_ST_FOR_DAY").c_str(), stat.sessionTime);
+		}
+		ImGui::End();
+		popStyle();
+	} 
+
 	void renderAll(FPS& fps, FPVDrone& drone, BuildingSettings& buildSettings,
-		Building& build) {
+		Building& build, Sound& sound) {
 		renderMainWindow(fps, drone, buildSettings);
 		renderPerformanceWindow(fps);
 		renderPricesWindow(drone);
 		renderNamesWindow();
 		renderBalanceRatingWindow();
 		renderOtherWindow(build);
-		renderDevWindow();
+		renderDevWindow(fps.deltaTime, sound);
+		renderStatistickWin();
 
 		const float spacing = ImGui::GetStyle().ItemSpacing.x;
 

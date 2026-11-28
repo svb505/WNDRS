@@ -42,6 +42,9 @@
 #include <fstream>
 #include "DecorationRenderer.h"
 #include "RoadRenderer.h"
+#include "jsonParcer.h"
+#include "statistick.h"
+#include "weather.h"
 
 using json = nlohmann::json;
 
@@ -55,6 +58,7 @@ Sound sound;
 Bot bot;
 DecorationRenderer decorationRenderer;
 RoadRenderer roadRenderer;
+Weather weat;
 
 void UpdateDecorationLighting( DecorationRenderer& renderer,float hour){
     if (hour >= 7.0f && hour < 18.0f) {
@@ -198,6 +202,8 @@ int main() {
     decorationRenderer.initWindow(window);
     roadRenderer.Initialize("shaders");
 
+    sessionNumber = getSessionNumber();
+
     if (!decorationRenderer.Initialize("shaders", 1024)) {
         std::cerr << "Failed to initialize DecorationRenderer\n";
     }
@@ -214,12 +220,16 @@ int main() {
     double lastTime = glfwGetTime();
     FPS fpsVars;
 
+    isWinter = getBoolFromJson("WINTER");
+
     initLighting();
     LoadAllTextures();
     loadMap("maps/map.json");
 
     sound.setupBuffers();
     sound.createSources();
+
+    weat.generate(cam);
 
     LoadingScreen::Show(window, "Loading fpv drone...");
     base.LoadOBJ("res/models/fpv/base.obj", 1.0f);
@@ -254,7 +264,30 @@ int main() {
     decor.initDecoration("res/models/trash_bin/trash_bin.obj", DecType::TRASH_BIN,
         "res/models/trash_bin/trash_bin_texture.png");
 
-    decor.initPositions("maps/map.json");
+    LoadingScreen::Show(window, "Loading traffic light...");
+    decor.initDecoration("res/models/traffic_light/traffic_light.obj", DecType::TRAFFIC_LIGHT,
+        "res/models/traffic_light/traffic_light_tex.png");
+
+    LoadingScreen::Show(window, "Loading road litter...");
+    decor.initDecoration("res/models/road_litter/road_litter.obj", DecType::ROAD_LITTER,
+        "");
+
+    LoadingScreen::Show(window, "Loading snowman...");
+    decor.initDecoration("res/models/snowman/snowman.obj", DecType::SNOWMAN,
+        "res/models/snowman/snowman_texture.jpg");
+
+    LoadingScreen::Show(window, "Loading snowdrift...");
+    decor.initDecoration("res/models/snowdrift/snowdrift.obj", DecType::SNOW_DRIFT,
+        "res/models/snowdrift/snowdrift_texture.jpg");
+
+    LoadingScreen::Show(window, "Loading curb...");
+    decor.initDecoration("res/models/curb/curb.obj", DecType::CURB,
+        "res/models/curb/curb_tex.png");
+
+    
+
+    if (getBoolFromJson("WINTER")) decor.initPositions("maps/winter_map.json",decorationRenderer);
+    else decor.initPositions("maps/map.json", decorationRenderer);
 
     glfwSetCursorPosCallback(window, mouse_callback);
 
@@ -280,6 +313,8 @@ int main() {
 
         countFps(fpsVars, lastTime, currentTime);
 
+        sessionTime += fpsVars.deltaTime;
+
         if (!bot.isActive()) bot.spawn(drone, build);
 
         bot.update(fpsVars.deltaTime, cam, drone, build, sound, true);
@@ -292,7 +327,6 @@ int main() {
         
         drawSky();
         drawGround();
-        //drawRoadsFromJson(mapJson);
 
         glEnable(GL_POLYGON_OFFSET_FILL);
         glPolygonOffset(-2.0f, -2.0f);
@@ -302,6 +336,11 @@ int main() {
         drone.checkIfCanPlaceInShelf(cam);
 
         bot.draw();
+
+        if (isWinter) {
+            weat.update(cam, build.getBuildSettings(),fpsVars.deltaTime);
+            weat.draw();
+        }
 
         if (canDrawEquipModel && !objName.empty()) drone.drawEquipModel(objName, cam, false, base);
 
@@ -315,11 +354,13 @@ int main() {
         decorationRenderer.UpdateStreetLights(decor);
         roadRenderer.SetLights( decorationRenderer.GetPointLights(),{ 0.25f, 0.25f, 0.28f });
 
+        decorationRenderer.UpdateTrafficLights(fpsVars.deltaTime);
         UpdateDecorationLighting(decorationRenderer, heure);
         decorationRenderer.Render(decor, cam.getCamPos(), ECRAN_W, ECRAN_H);
+
         roadRenderer.drawRoadsFromJson(mapJson,allTextures["ROAD"]);
 
-        gui.renderAll(fpsVars, drone, build.getBuildSettings(), build);
+        gui.renderAll(fpsVars, drone, build.getBuildSettings(), build, sound);
 
         ImGui::Render();
 
@@ -370,6 +411,11 @@ int main() {
         glfwSwapBuffers(window);
         glfwPollEvents();
     }
+    Stat stat = { profitForSession, sallesForDay, losses, sessionTime };
+
+    saveStatistickToJSON(stat);
+
+    changePlayerConfig("WINTER", isWinter, "config.json");
 
     saveDayToDb(day);
     saveLevelAndPurchasesToDb(level,purchasesForSession);
