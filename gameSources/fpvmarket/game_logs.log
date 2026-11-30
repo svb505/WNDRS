@@ -79994,3 +79994,680 @@
 19:33:23 [INFO] Model loaded from cache: res/models/fpv_controller/controller.obj | Vertices: 61956
 19:33:23 [INFO] Model loaded from cache: res/models/fpv_bat/battery.obj | Vertices: 25344
 19:33:23 [INFO] Model loaded from cache: res/models/human/man.obj | Vertices: 89280
+16:43:51 [ERROR] Cannot load texture: res/icons/card.png
+16:43:52 [INFO] Model loaded from cache: res/models/fpv/base.obj | Vertices: 113322
+16:43:52 [INFO] Model loaded from cache: res/models/warehouse/warehouse_rack.obj | Vertices: 1236
+16:43:52 [INFO] Model loaded from cache: res/models/cash_register/cash_register.obj | Vertices: 1074
+16:43:52 [INFO] Model loaded from cache: res/models/eas_gate/eas_gate.obj | Vertices: 1692
+16:43:52 [INFO] Model loaded from cache: res/models/builds/rue_2_cotes_complete.obj | Vertices: 236988
+16:43:52 [INFO] Model loaded from cache: res/models/fence/city_fence.obj | Vertices: 2076
+16:43:52 [INFO] Model loaded from cache: res/models/trees/tree.obj | Vertices: 12048
+16:43:52 [ERROR] Cannot load texture: res/models/trees/tex.jpg
+16:43:52 [INFO] Model loaded from cache: res/models/streetlamp/streetlamp.obj | Vertices: 6234
+16:43:52 [INFO] Model loaded from cache: res/models/bench/bench.obj | Vertices: 900
+16:43:52 [INFO] Model loaded from cache: res/models/flower_bed/flower_bed.obj | Vertices: 13440
+16:43:52 [INFO] Model loaded from cache: res/models/trash_bin/trash_bin.obj | Vertices: 2592
+16:43:52 [INFO] Model loaded from cache: res/models/traffic_light/traffic_light.obj | Vertices: 3348
+16:43:52 [INFO] Model loaded from cache: res/models/road_litter/road_litter.obj | Vertices: 60774
+16:43:52 [INFO] Model loaded from cache: res/models/snowman/snowman.obj | Vertices: 22524
+16:43:53 [INFO] Model loaded from cache: res/models/snowdrift/snowdrift.obj | Vertices: 75600
+16:43:53 [INFO] Model loaded from cache: res/models/curb/curb.obj | Vertices: 216
+16:43:53 [INFO] Loaded 483 decorations from JSON
+16:43:53 [INFO] Model loaded from cache: res/models/marker/free_slot_marker.obj | Vertices: 24
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_assemblee/fpv_drone.obj | Vertices: 14376
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_bat3/battery_texture_1_volthawk.png
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_bat2/battery_texture_2_cybercell.png
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_bat3/fpv_battery.obj | Vertices: 6384
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_bat2/fpv_battery.obj | Vertices: 6384
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_cam2/fpv_camera_tex_A.png
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_cam2/fpv_camera.obj | Vertices: 9312
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_controller2/fpv_radio_texture.png
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_cam3/fpv_camera_tex_B.png16:43:53 [INFO] Model loaded from cache: res/models/fpv_controller2/fpv_radio.obj | Vertices: 6870
+
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_FC1/fc_texture_green_silver.png
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_cam3/fpv_camera.obj | Vertices: 9312
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_FC1/fc_20x20_mini.obj | Vertices: 4998
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_FC2/fc_texture_black_gold.png16:43:53 [ERROR] Cannot load texture: res/models/fpv_frame2/fpv_frame_texture.png
+
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_frame2/fpv_frame.obj | Vertices: 51132
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_FC2/fc_30x30_f4.obj | Vertices: 7794
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_motor2/fpv_motor_tex_A.png
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_motor2/fpv_motor.obj | Vertices: 20676
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_motor3/fpv_motor_tex_B.png
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_motor3/fpv_motor.obj | Vertices: 20676
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_propeller2/prop_bi_5048_texture.png
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_propeller2/prop_bi_5048.obj | Vertices: 19122
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_propeller3/prop_tri_5143_texture.png
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_propeller3/prop_tri_5143.obj | Vertices: 28143
+16:43:53 [ERROR] Cannot load texture: res/models/fpv_goggles2/fpv_goggles_texture.png
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_goggles2/fpv_goggles.obj | Vertices: 33024
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_cam/fpv_camera.obj | Vertices: 2952
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_goggles/fpv_goggles.obj | Vertices: 4272
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_propeller/fpv_propeller.obj | Vertices: 24012
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_motor/fpv_motor.obj | Vertices: 7632
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_frame/fpv_frame.obj | Vertices: 2016
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_controller/controller.obj | Vertices: 61956
+16:43:53 [INFO] Model loaded from cache: res/models/fpv_bat/battery.obj | Vertices: 25344
+16:43:53 [INFO] Model loaded from cache: res/models/human/man.obj | Vertices: 89280
+16:45:13 [ERROR] Cannot load texture: res/icons/card.png
+16:45:14 [INFO] Model loaded from cache: res/models/fpv/base.obj | Vertices: 113322
+16:45:14 [INFO] Model loaded from cache: res/models/warehouse/warehouse_rack.obj | Vertices: 1236
+16:45:14 [INFO] Model loaded from cache: res/models/cash_register/cash_register.obj | Vertices: 1074
+16:45:14 [INFO] Model loaded from cache: res/models/eas_gate/eas_gate.obj | Vertices: 1692
+16:45:14 [INFO] Model loaded from cache: res/models/builds/rue_2_cotes_complete.obj | Vertices: 236988
+16:45:14 [INFO] Model loaded from cache: res/models/fence/city_fence.obj | Vertices: 2076
+16:45:14 [INFO] Model loaded from cache: res/models/trees/tree.obj | Vertices: 12048
+16:45:14 [ERROR] Cannot load texture: res/models/trees/tex.jpg
+16:45:14 [INFO] Model loaded from cache: res/models/streetlamp/streetlamp.obj | Vertices: 6234
+16:45:14 [INFO] Model loaded from cache: res/models/bench/bench.obj | Vertices: 900
+16:45:15 [INFO] Model loaded from cache: res/models/flower_bed/flower_bed.obj | Vertices: 13440
+16:45:15 [INFO] Model loaded from cache: res/models/trash_bin/trash_bin.obj | Vertices: 2592
+16:45:15 [INFO] Model loaded from cache: res/models/traffic_light/traffic_light.obj | Vertices: 3348
+16:45:15 [INFO] Model loaded from cache: res/models/road_litter/road_litter.obj | Vertices: 60774
+16:45:15 [INFO] Model loaded from cache: res/models/snowman/snowman.obj | Vertices: 22524
+16:45:15 [INFO] Model loaded from cache: res/models/snowdrift/snowdrift.obj | Vertices: 75600
+16:45:15 [INFO] Model loaded from cache: res/models/curb/curb.obj | Vertices: 216
+16:45:15 [INFO] Loaded 483 decorations from JSON
+16:45:15 [INFO] Model loaded from cache: res/models/marker/free_slot_marker.obj | Vertices: 24
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_assemblee/fpv_drone.obj | Vertices: 14376
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_bat3/battery_texture_1_volthawk.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_bat3/fpv_battery.obj | Vertices: 6384
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_bat2/battery_texture_2_cybercell.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_bat2/fpv_battery.obj | Vertices: 6384
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_cam2/fpv_camera_tex_A.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_cam2/fpv_camera.obj | Vertices: 9312
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_cam3/fpv_camera_tex_B.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_cam3/fpv_camera.obj | Vertices: 9312
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_controller2/fpv_radio_texture.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_controller2/fpv_radio.obj | Vertices: 6870
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_FC1/fc_texture_green_silver.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_FC1/fc_20x20_mini.obj | Vertices: 4998
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_FC2/fc_texture_black_gold.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_FC2/fc_30x30_f4.obj | Vertices: 7794
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_frame2/fpv_frame_texture.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_frame2/fpv_frame.obj | Vertices: 51132
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_propeller2/prop_bi_5048_texture.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_propeller2/prop_bi_5048.obj | Vertices: 19122
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_motor2/fpv_motor_tex_A.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_motor2/fpv_motor.obj | Vertices: 20676
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_propeller3/prop_tri_5143_texture.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_propeller3/prop_tri_5143.obj | Vertices: 28143
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_motor3/fpv_motor_tex_B.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_motor3/fpv_motor.obj | Vertices: 20676
+16:45:15 [ERROR] Cannot load texture: res/models/fpv_goggles2/fpv_goggles_texture.png
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_goggles2/fpv_goggles.obj | Vertices: 33024
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_cam/fpv_camera.obj | Vertices: 2952
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_goggles/fpv_goggles.obj | Vertices: 4272
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_propeller/fpv_propeller.obj | Vertices: 24012
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_frame/fpv_frame.obj | Vertices: 2016
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_motor/fpv_motor.obj | Vertices: 7632
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_controller/controller.obj | Vertices: 61956
+16:45:15 [INFO] Model loaded from cache: res/models/fpv_bat/battery.obj | Vertices: 25344
+16:45:15 [INFO] Model loaded from cache: res/models/human/man.obj | Vertices: 89280
+16:45:53 [ERROR] Cannot load texture: res/icons/card.png
+16:45:54 [INFO] Model loaded from cache: res/models/fpv/base.obj | Vertices: 113322
+16:45:54 [INFO] Model loaded from cache: res/models/warehouse/warehouse_rack.obj | Vertices: 1236
+16:45:54 [INFO] Model loaded from cache: res/models/cash_register/cash_register.obj | Vertices: 1074
+16:45:54 [INFO] Model loaded from cache: res/models/eas_gate/eas_gate.obj | Vertices: 1692
+16:45:54 [INFO] Model loaded from cache: res/models/builds/rue_2_cotes_complete.obj | Vertices: 236988
+16:45:54 [INFO] Model loaded from cache: res/models/fence/city_fence.obj | Vertices: 2076
+16:45:54 [INFO] Model loaded from cache: res/models/trees/tree.obj | Vertices: 12048
+16:45:54 [ERROR] Cannot load texture: res/models/trees/tex.jpg
+16:45:55 [INFO] Model loaded from cache: res/models/streetlamp/streetlamp.obj | Vertices: 6234
+16:45:55 [INFO] Model loaded from cache: res/models/bench/bench.obj | Vertices: 900
+16:45:55 [INFO] Model loaded from cache: res/models/flower_bed/flower_bed.obj | Vertices: 13440
+16:45:55 [INFO] Model loaded from cache: res/models/trash_bin/trash_bin.obj | Vertices: 2592
+16:45:55 [INFO] Model loaded from cache: res/models/traffic_light/traffic_light.obj | Vertices: 3348
+16:45:55 [INFO] Model loaded from cache: res/models/road_litter/road_litter.obj | Vertices: 60774
+16:45:55 [INFO] Model loaded from cache: res/models/snowman/snowman.obj | Vertices: 22524
+16:45:55 [INFO] Model loaded from cache: res/models/snowdrift/snowdrift.obj | Vertices: 75600
+16:45:55 [INFO] Model loaded from cache: res/models/curb/curb.obj | Vertices: 216
+16:45:55 [INFO] Loaded 483 decorations from JSON
+16:45:55 [INFO] Model loaded from cache: res/models/marker/free_slot_marker.obj | Vertices: 24
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_assemblee/fpv_drone.obj | Vertices: 14376
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_bat3/battery_texture_1_volthawk.png
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_bat3/fpv_battery.obj | Vertices: 6384
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_bat2/battery_texture_2_cybercell.png
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_bat2/fpv_battery.obj | Vertices: 6384
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_cam2/fpv_camera_tex_A.png
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_cam2/fpv_camera.obj | Vertices: 9312
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_cam3/fpv_camera_tex_B.png
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_cam3/fpv_camera.obj | Vertices: 9312
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_controller2/fpv_radio_texture.png
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_FC1/fc_texture_green_silver.png
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_controller2/fpv_radio.obj | Vertices: 6870
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_FC1/fc_20x20_mini.obj | Vertices: 4998
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_FC2/fc_texture_black_gold.png
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_FC2/fc_30x30_f4.obj | Vertices: 7794
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_frame2/fpv_frame_texture.png
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_frame2/fpv_frame.obj | Vertices: 51132
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_propeller2/prop_bi_5048_texture.png
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_propeller2/prop_bi_5048.obj | Vertices: 19122
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_propeller3/prop_tri_5143_texture.png
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_propeller3/prop_tri_5143.obj | Vertices: 28143
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_goggles2/fpv_goggles_texture.png
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_goggles2/fpv_goggles.obj | Vertices: 33024
+16:45:55 [ERROR] Cannot load texture: res/models/fpv_motor2/fpv_motor_tex_A.png16:45:55 [ERROR] Cannot load texture: res/models/fpv_motor3/fpv_motor_tex_B.png
+
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_motor2/fpv_motor.obj | Vertices: 20676
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_motor3/fpv_motor.obj | Vertices: 20676
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_cam/fpv_camera.obj | Vertices: 2952
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_goggles/fpv_goggles.obj | Vertices: 4272
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_propeller/fpv_propeller.obj | Vertices: 24012
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_motor/fpv_motor.obj | Vertices: 7632
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_frame/fpv_frame.obj | Vertices: 2016
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_controller/controller.obj | Vertices: 61956
+16:45:55 [INFO] Model loaded from cache: res/models/fpv_bat/battery.obj | Vertices: 25344
+16:45:56 [INFO] Model loaded from cache: res/models/human/man.obj | Vertices: 89280
+16:46:06 [INFO] Language config recovered
+16:48:25 [ERROR] Cannot load texture: res/icons/card.png
+16:48:25 [INFO] Model loaded from cache: res/models/fpv/base.obj | Vertices: 113322
+16:48:26 [INFO] Model loaded from cache: res/models/warehouse/warehouse_rack.obj | Vertices: 1236
+16:48:26 [INFO] Model loaded from cache: res/models/cash_register/cash_register.obj | Vertices: 1074
+16:48:26 [INFO] Model loaded from cache: res/models/eas_gate/eas_gate.obj | Vertices: 1692
+16:48:26 [INFO] Model loaded from cache: res/models/builds/rue_2_cotes_complete.obj | Vertices: 236988
+16:48:26 [INFO] Model loaded from cache: res/models/fence/city_fence.obj | Vertices: 2076
+16:48:26 [INFO] Model loaded from cache: res/models/trees/tree.obj | Vertices: 12048
+16:48:26 [ERROR] Cannot load texture: res/models/trees/tex.jpg
+16:48:26 [INFO] Model loaded from cache: res/models/streetlamp/streetlamp.obj | Vertices: 6234
+16:48:26 [INFO] Model loaded from cache: res/models/bench/bench.obj | Vertices: 900
+16:48:26 [INFO] Model loaded from cache: res/models/flower_bed/flower_bed.obj | Vertices: 13440
+16:48:26 [INFO] Model loaded from cache: res/models/trash_bin/trash_bin.obj | Vertices: 2592
+16:48:26 [INFO] Model loaded from cache: res/models/traffic_light/traffic_light.obj | Vertices: 3348
+16:48:26 [INFO] Model loaded from cache: res/models/road_litter/road_litter.obj | Vertices: 60774
+16:48:26 [INFO] Model loaded from cache: res/models/snowman/snowman.obj | Vertices: 22524
+16:48:26 [INFO] Model loaded from cache: res/models/snowdrift/snowdrift.obj | Vertices: 75600
+16:48:26 [INFO] Model loaded from cache: res/models/curb/curb.obj | Vertices: 216
+16:48:26 [INFO] Loaded 442 decorations from JSON
+16:48:26 [INFO] Model loaded from cache: res/models/marker/free_slot_marker.obj | Vertices: 24
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_assemblee/fpv_drone.obj | Vertices: 14376
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_bat3/battery_texture_1_volthawk.png
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_bat3/fpv_battery.obj | Vertices: 6384
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_bat2/battery_texture_2_cybercell.png
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_bat2/fpv_battery.obj | Vertices: 6384
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_cam2/fpv_camera_tex_A.png
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_cam2/fpv_camera.obj | Vertices: 9312
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_cam3/fpv_camera_tex_B.png
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_cam3/fpv_camera.obj | Vertices: 9312
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_controller2/fpv_radio_texture.png
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_controller2/fpv_radio.obj | Vertices: 6870
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_FC1/fc_texture_green_silver.png
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_FC2/fc_texture_black_gold.png16:48:26 [INFO] Model loaded from cache: res/models/fpv_FC1/fc_20x20_mini.obj | Vertices: 4998
+
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_FC2/fc_30x30_f4.obj | Vertices: 7794
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_frame2/fpv_frame_texture.png
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_frame2/fpv_frame.obj | Vertices: 51132
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_propeller2/prop_bi_5048_texture.png
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_propeller2/prop_bi_5048.obj | Vertices: 19122
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_motor2/fpv_motor_tex_A.png
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_propeller3/prop_tri_5143_texture.png16:48:26 [INFO] Model loaded from cache: res/models/fpv_motor2/fpv_motor.obj | Vertices: 20676
+
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_propeller3/prop_tri_5143.obj | Vertices: 28143
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_motor3/fpv_motor_tex_B.png
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_motor3/fpv_motor.obj | Vertices: 20676
+16:48:26 [ERROR] Cannot load texture: res/models/fpv_goggles2/fpv_goggles_texture.png
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_goggles2/fpv_goggles.obj | Vertices: 33024
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_cam/fpv_camera.obj | Vertices: 2952
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_goggles/fpv_goggles.obj | Vertices: 4272
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_propeller/fpv_propeller.obj | Vertices: 24012
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_motor/fpv_motor.obj | Vertices: 7632
+16:48:26 [INFO] Model loaded from cache: res/models/fpv_frame/fpv_frame.obj | Vertices: 2016
+16:48:27 [INFO] Model loaded from cache: res/models/fpv_controller/controller.obj | Vertices: 61956
+16:48:27 [INFO] Model loaded from cache: res/models/fpv_bat/battery.obj | Vertices: 25344
+16:48:27 [INFO] Model loaded from cache: res/models/human/man.obj | Vertices: 89280
+16:48:30 [INFO] Language config recovered
+16:48:35 [ERROR] Cannot load texture: res/icons/card.png
+16:48:35 [INFO] Model loaded from cache: res/models/fpv/base.obj | Vertices: 113322
+16:48:36 [INFO] Model loaded from cache: res/models/warehouse/warehouse_rack.obj | Vertices: 1236
+16:48:36 [INFO] Model loaded from cache: res/models/cash_register/cash_register.obj | Vertices: 1074
+16:48:36 [INFO] Model loaded from cache: res/models/eas_gate/eas_gate.obj | Vertices: 1692
+16:48:36 [INFO] Model loaded from cache: res/models/builds/rue_2_cotes_complete.obj | Vertices: 236988
+16:48:36 [INFO] Model loaded from cache: res/models/fence/city_fence.obj | Vertices: 2076
+16:48:36 [INFO] Model loaded from cache: res/models/trees/tree.obj | Vertices: 12048
+16:48:36 [ERROR] Cannot load texture: res/models/trees/tex.jpg
+16:48:36 [INFO] Model loaded from cache: res/models/streetlamp/streetlamp.obj | Vertices: 6234
+16:48:36 [INFO] Model loaded from cache: res/models/bench/bench.obj | Vertices: 900
+16:48:36 [INFO] Model loaded from cache: res/models/flower_bed/flower_bed.obj | Vertices: 13440
+16:48:36 [INFO] Model loaded from cache: res/models/trash_bin/trash_bin.obj | Vertices: 2592
+16:48:36 [INFO] Model loaded from cache: res/models/traffic_light/traffic_light.obj | Vertices: 3348
+16:48:36 [INFO] Model loaded from cache: res/models/road_litter/road_litter.obj | Vertices: 60774
+16:48:36 [INFO] Model loaded from cache: res/models/snowman/snowman.obj | Vertices: 22524
+16:48:36 [INFO] Model loaded from cache: res/models/snowdrift/snowdrift.obj | Vertices: 75600
+16:48:36 [INFO] Model loaded from cache: res/models/curb/curb.obj | Vertices: 216
+16:48:36 [INFO] Loaded 442 decorations from JSON
+16:48:36 [INFO] Model loaded from cache: res/models/marker/free_slot_marker.obj | Vertices: 24
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_assemblee/fpv_drone.obj | Vertices: 14376
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_bat2/battery_texture_2_cybercell.png
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_bat3/battery_texture_1_volthawk.png
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_bat2/fpv_battery.obj | Vertices: 6384
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_bat3/fpv_battery.obj | Vertices: 6384
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_cam2/fpv_camera_tex_A.png
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_cam2/fpv_camera.obj | Vertices: 9312
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_cam3/fpv_camera_tex_B.png
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_cam3/fpv_camera.obj | Vertices: 9312
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_controller2/fpv_radio_texture.png
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_controller2/fpv_radio.obj | Vertices: 6870
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_FC1/fc_texture_green_silver.png
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_FC1/fc_20x20_mini.obj | Vertices: 4998
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_frame2/fpv_frame_texture.png
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_frame2/fpv_frame.obj | Vertices: 51132
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_FC2/fc_texture_black_gold.png
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_FC2/fc_30x30_f4.obj | Vertices: 7794
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_propeller2/prop_bi_5048_texture.png
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_propeller2/prop_bi_5048.obj | Vertices: 19122
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_propeller3/prop_tri_5143_texture.png
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_propeller3/prop_tri_5143.obj | Vertices: 28143
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_motor2/fpv_motor_tex_A.png16:48:36 [ERROR] Cannot load texture: res/models/fpv_motor3/fpv_motor_tex_B.png
+
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_motor3/fpv_motor.obj | Vertices: 2067616:48:36 [INFO] Model loaded from cache: res/models/fpv_motor2/fpv_motor.obj | Vertices: 20676
+
+16:48:36 [ERROR] Cannot load texture: res/models/fpv_goggles2/fpv_goggles_texture.png
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_goggles2/fpv_goggles.obj | Vertices: 33024
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_cam/fpv_camera.obj | Vertices: 2952
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_goggles/fpv_goggles.obj | Vertices: 4272
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_propeller/fpv_propeller.obj | Vertices: 24012
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_motor/fpv_motor.obj | Vertices: 7632
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_frame/fpv_frame.obj | Vertices: 2016
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_controller/controller.obj | Vertices: 61956
+16:48:36 [INFO] Model loaded from cache: res/models/fpv_bat/battery.obj | Vertices: 25344
+16:48:37 [INFO] Model loaded from cache: res/models/human/man.obj | Vertices: 89280
+16:48:43 [ERROR] Cannot load texture: res/icons/card.png
+16:48:44 [INFO] Model loaded from cache: res/models/fpv/base.obj | Vertices: 113322
+16:48:44 [INFO] Model loaded from cache: res/models/warehouse/warehouse_rack.obj | Vertices: 1236
+16:48:44 [INFO] Model loaded from cache: res/models/cash_register/cash_register.obj | Vertices: 1074
+16:48:44 [INFO] Model loaded from cache: res/models/eas_gate/eas_gate.obj | Vertices: 1692
+16:48:44 [INFO] Model loaded from cache: res/models/builds/rue_2_cotes_complete.obj | Vertices: 236988
+16:48:44 [INFO] Model loaded from cache: res/models/fence/city_fence.obj | Vertices: 2076
+16:48:44 [INFO] Model loaded from cache: res/models/trees/tree.obj | Vertices: 12048
+16:48:44 [ERROR] Cannot load texture: res/models/trees/tex.jpg
+16:48:44 [INFO] Model loaded from cache: res/models/streetlamp/streetlamp.obj | Vertices: 6234
+16:48:44 [INFO] Model loaded from cache: res/models/bench/bench.obj | Vertices: 900
+16:48:44 [INFO] Model loaded from cache: res/models/flower_bed/flower_bed.obj | Vertices: 13440
+16:48:44 [INFO] Model loaded from cache: res/models/trash_bin/trash_bin.obj | Vertices: 2592
+16:48:44 [INFO] Model loaded from cache: res/models/traffic_light/traffic_light.obj | Vertices: 3348
+16:48:44 [INFO] Model loaded from cache: res/models/road_litter/road_litter.obj | Vertices: 60774
+16:48:44 [INFO] Model loaded from cache: res/models/snowman/snowman.obj | Vertices: 22524
+16:48:44 [INFO] Model loaded from cache: res/models/snowdrift/snowdrift.obj | Vertices: 75600
+16:48:44 [INFO] Model loaded from cache: res/models/curb/curb.obj | Vertices: 216
+16:48:44 [INFO] Loaded 483 decorations from JSON
+16:48:44 [INFO] Model loaded from cache: res/models/marker/free_slot_marker.obj | Vertices: 24
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_assemblee/fpv_drone.obj | Vertices: 14376
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_bat3/battery_texture_1_volthawk.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_bat3/fpv_battery.obj | Vertices: 6384
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_bat2/battery_texture_2_cybercell.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_bat2/fpv_battery.obj | Vertices: 6384
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_cam2/fpv_camera_tex_A.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_cam2/fpv_camera.obj | Vertices: 9312
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_cam3/fpv_camera_tex_B.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_cam3/fpv_camera.obj | Vertices: 9312
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_FC1/fc_texture_green_silver.png
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_controller2/fpv_radio_texture.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_FC1/fc_20x20_mini.obj | Vertices: 4998
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_controller2/fpv_radio.obj | Vertices: 6870
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_FC2/fc_texture_black_gold.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_FC2/fc_30x30_f4.obj | Vertices: 7794
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_frame2/fpv_frame_texture.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_frame2/fpv_frame.obj | Vertices: 51132
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_propeller2/prop_bi_5048_texture.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_propeller2/prop_bi_5048.obj | Vertices: 19122
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_propeller3/prop_tri_5143_texture.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_propeller3/prop_tri_5143.obj | Vertices: 28143
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_motor2/fpv_motor_tex_A.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_motor2/fpv_motor.obj | Vertices: 20676
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_motor3/fpv_motor_tex_B.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_motor3/fpv_motor.obj | Vertices: 20676
+16:48:45 [ERROR] Cannot load texture: res/models/fpv_goggles2/fpv_goggles_texture.png
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_goggles2/fpv_goggles.obj | Vertices: 33024
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_cam/fpv_camera.obj | Vertices: 2952
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_goggles/fpv_goggles.obj | Vertices: 4272
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_propeller/fpv_propeller.obj | Vertices: 24012
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_motor/fpv_motor.obj | Vertices: 7632
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_frame/fpv_frame.obj | Vertices: 2016
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_controller/controller.obj | Vertices: 61956
+16:48:45 [INFO] Model loaded from cache: res/models/fpv_bat/battery.obj | Vertices: 25344
+16:48:45 [INFO] Model loaded from cache: res/models/human/man.obj | Vertices: 89280
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:50 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:51 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:52 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:53 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:54 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
+16:48:55 [ERROR] Preview not found for component: FPV DRN
